@@ -1,0 +1,494 @@
+{
+  "stephen curry": {
+    "overall": 99,
+    "archetype": "Limitless range",
+    "skills": {
+      "inside": 91,
+      "shooting": 99,
+      "creation": 96,
+      "defense": 78,
+      "rebound": 61,
+      "ft": 91
+    }
+  },
+  "klay thompson": {
+    "overall": 94,
+    "archetype": "Splash specialist",
+    "skills": {
+      "inside": 82,
+      "shooting": 97,
+      "creation": 66,
+      "defense": 91,
+      "rebound": 61,
+      "ft": 87
+    }
+  },
+  "draymond green": {
+    "overall": 91,
+    "archetype": "Defensive conductor",
+    "skills": {
+      "inside": 76,
+      "shooting": 67,
+      "creation": 91,
+      "defense": 98,
+      "rebound": 86,
+      "ft": 80
+    }
+  },
+  "lebron james": {
+    "overall": 99,
+    "archetype": "All-around force",
+    "skills": {
+      "inside": 99,
+      "shooting": 85,
+      "creation": 99,
+      "defense": 94,
+      "rebound": 89,
+      "ft": 85
+    }
+  },
+  "anthony davis": {
+    "overall": 97,
+    "archetype": "Two-way big",
+    "skills": {
+      "inside": 97,
+      "shooting": 68,
+      "creation": 69,
+      "defense": 99,
+      "rebound": 95,
+      "ft": 81
+    }
+  },
+  "jayson tatum": {
+    "overall": 95,
+    "archetype": "Three-level scorer",
+    "skills": {
+      "inside": 94,
+      "shooting": 90,
+      "creation": 84,
+      "defense": 90,
+      "rebound": 85,
+      "ft": 86
+    }
+  },
+  "jaylen brown": {
+    "overall": 92,
+    "archetype": "Two-way wing",
+    "skills": {
+      "inside": 92,
+      "shooting": 86,
+      "creation": 75,
+      "defense": 91,
+      "rebound": 73,
+      "ft": 85
+    }
+  },
+  "kawhi leonard": {
+    "overall": 97,
+    "archetype": "Two-way machine",
+    "skills": {
+      "inside": 96,
+      "shooting": 90,
+      "creation": 80,
+      "defense": 99,
+      "rebound": 80,
+      "ft": 86
+    }
+  },
+  "james harden": {
+    "overall": 97,
+    "archetype": "Offensive engine",
+    "skills": {
+      "inside": 95,
+      "shooting": 92,
+      "creation": 98,
+      "defense": 67,
+      "rebound": 74,
+      "ft": 86
+    }
+  },
+  "joel embiid": {
+    "overall": 97,
+    "archetype": "Dominant scorer",
+    "skills": {
+      "inside": 98,
+      "shooting": 80,
+      "creation": 78,
+      "defense": 95,
+      "rebound": 94,
+      "ft": 83
+    }
+  },
+  "bam adebayo": {
+    "overall": 91,
+    "archetype": "Switchable anchor",
+    "skills": {
+      "inside": 88,
+      "shooting": 35,
+      "creation": 84,
+      "defense": 97,
+      "rebound": 90,
+      "ft": 73
+    }
+  },
+  "giannis antetokounmpo": {
+    "overall": 98,
+    "archetype": "Relentless force",
+    "skills": {
+      "inside": 99,
+      "shooting": 58,
+      "creation": 89,
+      "defense": 98,
+      "rebound": 96,
+      "ft": 69
+    }
+  },
+  "khris middleton": {
+    "overall": 90,
+    "archetype": "Smooth shotmaker",
+    "skills": {
+      "inside": 86,
+      "shooting": 92,
+      "creation": 81,
+      "defense": 84,
+      "rebound": 65,
+      "ft": 86
+    }
+  },
+  "jrue holiday": {
+    "overall": 91,
+    "archetype": "Perimeter stopper",
+    "skills": {
+      "inside": 85,
+      "shooting": 86,
+      "creation": 89,
+      "defense": 99,
+      "rebound": 60,
+      "ft": 85
+    }
+  },
+  "damian lillard": {
+    "overall": 96,
+    "archetype": "Deep-range closer",
+    "skills": {
+      "inside": 93,
+      "shooting": 97,
+      "creation": 93,
+      "defense": 64,
+      "rebound": 50,
+      "ft": 90
+    }
+  },
+  "luka doncic": {
+    "overall": 97,
+    "archetype": "Offensive maestro",
+    "skills": {
+      "inside": 97,
+      "shooting": 90,
+      "creation": 99,
+      "defense": 67,
+      "rebound": 87,
+      "ft": 86
+    }
+  },
+  "nikola jokic": {
+    "overall": 99,
+    "archetype": "Offensive genius",
+    "skills": {
+      "inside": 98,
+      "shooting": 86,
+      "creation": 99,
+      "defense": 80,
+      "rebound": 97,
+      "ft": 85
+    }
+  },
+  "jamal murray": {
+    "overall": 89,
+    "archetype": "Big-game shotmaker",
+    "skills": {
+      "inside": 87,
+      "shooting": 92,
+      "creation": 84,
+      "defense": 74,
+      "rebound": 53,
+      "ft": 86
+    }
+  },
+  "kevin durant": {
+    "overall": 98,
+    "archetype": "Effortless bucket",
+    "skills": {
+      "inside": 98,
+      "shooting": 97,
+      "creation": 84,
+      "defense": 88,
+      "rebound": 81,
+      "ft": 87
+    }
+  },
+  "shai gilgeous-alexander": {
+    "overall": 96,
+    "archetype": "Crafty closer",
+    "skills": {
+      "inside": 99,
+      "shooting": 82,
+      "creation": 91,
+      "defense": 90,
+      "rebound": 65,
+      "ft": 84
+    }
+  },
+  "jalen brunson": {
+    "overall": 92,
+    "archetype": "Footwork specialist",
+    "skills": {
+      "inside": 94,
+      "shooting": 90,
+      "creation": 90,
+      "defense": 72,
+      "rebound": 45,
+      "ft": 86
+    }
+  },
+  "rudy gobert": {
+    "overall": 92,
+    "archetype": "Rim fortress",
+    "skills": {
+      "inside": 82,
+      "shooting": 10,
+      "creation": 43,
+      "defense": 99,
+      "rebound": 98,
+      "ft": 67
+    }
+  },
+  "donovan mitchell": {
+    "overall": 94,
+    "archetype": "Explosive shotmaker",
+    "skills": {
+      "inside": 95,
+      "shooting": 92,
+      "creation": 85,
+      "defense": 78,
+      "rebound": 57,
+      "ft": 86
+    }
+  },
+  "demar derozan": {
+    "overall": 92,
+    "archetype": "Midrange artist",
+    "skills": {
+      "inside": 97,
+      "shooting": 52,
+      "creation": 85,
+      "defense": 68,
+      "rebound": 61,
+      "ft": 77
+    }
+  },
+  "pascal siakam": {
+    "overall": 90,
+    "archetype": "Versatile scorer",
+    "skills": {
+      "inside": 92,
+      "shooting": 71,
+      "creation": 81,
+      "defense": 87,
+      "rebound": 83,
+      "ft": 81
+    }
+  },
+  "paul george": {
+    "overall": 94,
+    "archetype": "Two-way shotmaker",
+    "skills": {
+      "inside": 90,
+      "shooting": 94,
+      "creation": 81,
+      "defense": 97,
+      "rebound": 76,
+      "ft": 87
+    }
+  },
+  "tyrese haliburton": {
+    "overall": 91,
+    "archetype": "Passing visionary",
+    "skills": {
+      "inside": 81,
+      "shooting": 94,
+      "creation": 98,
+      "defense": 68,
+      "rebound": 52,
+      "ft": 87
+    }
+  },
+  "domantas sabonis": {
+    "overall": 92,
+    "archetype": "Passing rebounder",
+    "skills": {
+      "inside": 93,
+      "shooting": 56,
+      "creation": 93,
+      "defense": 69,
+      "rebound": 98,
+      "ft": 78
+    }
+  },
+  "devin booker": {
+    "overall": 94,
+    "archetype": "Three-level shotmaker",
+    "skills": {
+      "inside": 94,
+      "shooting": 92,
+      "creation": 88,
+      "defense": 72,
+      "rebound": 54,
+      "ft": 86
+    }
+  },
+  "trae young": {
+    "overall": 92,
+    "archetype": "Deep-range creator",
+    "skills": {
+      "inside": 84,
+      "shooting": 92,
+      "creation": 99,
+      "defense": 42,
+      "rebound": 33,
+      "ft": 86
+    }
+  },
+  "kyrie irving": {
+    "overall": 94,
+    "archetype": "Handle virtuoso",
+    "skills": {
+      "inside": 97,
+      "shooting": 95,
+      "creation": 89,
+      "defense": 64,
+      "rebound": 45,
+      "ft": 87
+    }
+  },
+  "anthony edwards": {
+    "overall": 93,
+    "archetype": "Explosive two-way guard",
+    "skills": {
+      "inside": 97,
+      "shooting": 87,
+      "creation": 80,
+      "defense": 89,
+      "rebound": 62,
+      "ft": 85
+    }
+  },
+  "karl-anthony towns": {
+    "overall": 93,
+    "archetype": "Elite shooting big",
+    "skills": {
+      "inside": 94,
+      "shooting": 95,
+      "creation": 78,
+      "defense": 70,
+      "rebound": 92,
+      "ft": 87
+    }
+  },
+  "mike conley": {
+    "overall": 89,
+    "archetype": "Steady floor general",
+    "skills": {
+      "inside": 82,
+      "shooting": 87,
+      "creation": 91,
+      "defense": 89,
+      "rebound": 42,
+      "ft": 85
+    }
+  },
+  "ja morant": {
+    "overall": 93,
+    "archetype": "Fearless aerial guard",
+    "skills": {
+      "inside": 99,
+      "shooting": 69,
+      "creation": 94,
+      "defense": 62,
+      "rebound": 62,
+      "ft": 81
+    }
+  },
+  "jaren jackson jr.": {
+    "overall": 89,
+    "archetype": "Mobile rim protector",
+    "skills": {
+      "inside": 85,
+      "shooting": 78,
+      "creation": 49,
+      "defense": 98,
+      "rebound": 66,
+      "ft": 83
+    }
+  },
+  "lamelo ball": {
+    "overall": 88,
+    "archetype": "Creative floor general",
+    "skills": {
+      "inside": 81,
+      "shooting": 89,
+      "creation": 95,
+      "defense": 63,
+      "rebound": 74,
+      "ft": 85
+    }
+  },
+  "zion williamson": {
+    "overall": 92,
+    "archetype": "Explosive power",
+    "skills": {
+      "inside": 99,
+      "shooting": 32,
+      "creation": 80,
+      "defense": 65,
+      "rebound": 80,
+      "ft": 72
+    }
+  },
+  "brandon ingram": {
+    "overall": 89,
+    "archetype": "Lengthy shot creator",
+    "skills": {
+      "inside": 91,
+      "shooting": 84,
+      "creation": 84,
+      "defense": 70,
+      "rebound": 64,
+      "ft": 84
+    }
+  },
+  "bradley beal": {
+    "overall": 91,
+    "archetype": "Smooth scoring guard",
+    "skills": {
+      "inside": 93,
+      "shooting": 89,
+      "creation": 82,
+      "defense": 62,
+      "rebound": 49,
+      "ft": 85
+    }
+  },
+  "brook lopez": {
+    "overall": 89,
+    "archetype": "Rim and range",
+    "skills": {
+      "inside": 88,
+      "shooting": 80,
+      "creation": 54,
+      "defense": 94,
+      "rebound": 71,
+      "ft": 83
+    }
+  }
+}

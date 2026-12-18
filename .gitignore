@@ -1,0 +1,9 @@
+node_modules/
+.voice-cache/
+.expressive-cache/
+.voice-venv/
+.stats-cache/
+voice-samples/
+dist/
+82-0.zip
+.DS_Store
